@@ -7,7 +7,7 @@ description: >-
   Do not use for polishing an existing prompt (/improve-prompt), sanity-checking an idea
   (/am-i-stupid), or writing application code directly.
 disable-model-invocation: true
-license: MIT
+license: Proprietary. See LICENSE in the repository root.
 compatibility: >-
   Requires Antigravity (ask_question, /audit-architecture, /deep-research) and Python
   3.10+ (stdlib only) for scripts/audit_spec_prompt.py.

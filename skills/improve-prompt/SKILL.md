@@ -7,7 +7,7 @@ description: >-
   the task. Do not use for executing the task directly, sanity-checking or planning an
   idea (/am-i-stupid), or authoring codebase-audited .md spec prompts (/write-a-prompt).
 disable-model-invocation: true
-license: MIT
+license: Proprietary. See LICENSE in the repository root.
 compatibility: >-
   Requires Antigravity (ask_question for /grill-me alignment) and Python 3.10+
   (stdlib only) for scripts/audit_prompt.py.

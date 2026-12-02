@@ -7,7 +7,7 @@ description: >-
   building. Do not use for quick prompt rewrites (/improve-prompt) or exhaustive
   codebase-grounded .md prompt authoring (/write-a-prompt).
 disable-model-invocation: true
-license: MIT
+license: Proprietary. See LICENSE in the repository root.
 compatibility: Requires Antigravity (ask_question for /grill-me, /research skill, and /plan artifacts).
 metadata:
   author: user

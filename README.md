@@ -52,3 +52,7 @@ mkdir -p ~/.gemini/config/skills ~/.gemini/config/agents
 cp -R ./bara-skills/skills/* ~/.gemini/config/skills/
 cp -R ./bara-skills/agents/* ~/.gemini/config/agents/
 ```
+
+## License
+
+All rights reserved. You may install and use these skills for personal or internal use, but redistribution or republication without prior written permission is prohibited. See [LICENSE](./LICENSE).

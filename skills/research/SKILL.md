@@ -7,7 +7,7 @@ description: >-
   conversation, especially on vague or underspecified prompts. Do not use for
   multi-system architectural comparisons, deep strategic audits, or exhaustive
   literature reviews; use deep-research instead.
-license: MIT
+license: Proprietary. See LICENSE in the repository root.
 compatibility: Requires web search, workspace file reading, and Python 3.10+ (stdlib only) for scripts/validate_brief.py.
 metadata:
   author: user

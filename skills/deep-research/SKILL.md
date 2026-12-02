@@ -7,7 +7,7 @@ description: >-
   /swarm model-tiered orchestration for broad architectural dives. Do not use
   for quick factual lookups, single-source doc checks, or fast tactical
   questions (use research instead).
-license: MIT
+license: Proprietary. See LICENSE in the repository root.
 compatibility: >-
   Requires web search, file read/write, subagent or swarm orchestration, and
   Python 3.10+ (stdlib only) for scripts/verify_claims_gate.py.
