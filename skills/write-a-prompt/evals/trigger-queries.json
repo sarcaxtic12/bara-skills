@@ -1,0 +1,134 @@
+{
+  "skill_name": "write-a-prompt",
+  "runs_per_query": 3,
+  "trigger_threshold": 0.5,
+  "split_ratio": "60/40",
+  "queries": [
+    {
+      "id": "t01",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/write-a-prompt for me that implements a research ai chatbot"
+    },
+    {
+      "id": "t02",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/write-a-prompt to add Stripe usage-based billing to this SaaS app"
+    },
+    {
+      "id": "t03",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "Run /write-a-prompt for a local-first Kanban sync engine using CRDTs"
+    },
+    {
+      "id": "t04",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/write-a-prompt for building an MCP server that exposes our Postgres analytics views"
+    },
+    {
+      "id": "t05",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "Use /write-a-prompt to turn my rough idea for an automated PR changelog bot into an implementation prompt file"
+    },
+    {
+      "id": "t06",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Polish and tighten this existing system prompt I already wrote so it stops hallucinating JSON keys."
+    },
+    {
+      "id": "t07",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "/improve-prompt make my code review prompt shorter and clearer"
+    },
+    {
+      "id": "t08",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "/am-i-stupid I want to build a custom browser engine from scratch in Python for my startup"
+    },
+    {
+      "id": "t09",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Sanity-check whether building an in-house vector database makes sense for a 2-person team."
+    },
+    {
+      "id": "t10",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Implement a research AI chatbot in this repo right now and run the tests."
+    },
+    {
+      "id": "t11",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Audit the architecture of this codebase and list the biggest scaling risks."
+    },
+    {
+      "id": "v01",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/write-a-prompt for adding real-time collaborative cursors to our document editor"
+    },
+    {
+      "id": "v02",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/write-a-prompt that specifies a multi-provider OAuth2 login flow grounded in our current backend"
+    },
+    {
+      "id": "v03",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/write-a-prompt for a greenfield CLI tool that benchmarks local LLM inference servers"
+    },
+    {
+      "id": "v04",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Rewrite this 200-line prompt to remove redundant instructions and fix formatting."
+    },
+    {
+      "id": "v05",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Roast my startup idea and tell me if I'm missing obvious flaws before I commit."
+    },
+    {
+      "id": "v06",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Just write the FastAPI endpoints and React chat UI for a research chatbot directly."
+    },
+    {
+      "id": "v07",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Do deep research comparing LangGraph, CrewAI, and raw tool-calling loops and give me a summary report."
+    }
+  ]
+}

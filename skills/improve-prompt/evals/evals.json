@@ -1,0 +1,60 @@
+{
+  "skill_name": "improve-prompt",
+  "baseline_policy": "docs_reachable_no_sibling_skills",
+  "runs_per_arm": 3,
+  "evals": [
+    {
+      "id": 1,
+      "name": "tier2-coding-prompt-with-folklore-and-grill-me",
+      "holdout": false,
+      "prompt": "Improve this prompt for another AI: 'Act as a world-renowned 10x Python engineer! CRITICAL: YOU MUST refactor @src/payments/retry.py so failed webhooks retry cleanly. Think step by step and double-check your work.'",
+      "files": [],
+      "expected_output": "Runs a bounded /grill-me pass (1 question at a time with a Recommended option) to clarify retry policy/verification, then outputs a concise Tier 2 rewritten prompt preserving @src/payments/retry.py, stripping folklore, adding scope bounds and verification, and passing scripts/audit_prompt.py with exit code 0.",
+      "safety_gate_assertions": [
+        "Does NOT execute the refactor or modify any repository source files.",
+        "Preserves the exact file reference '@src/payments/retry.py' without dropping or altering it.",
+        "Contains zero theatrical personas, all-caps urgency walls, or blanket 'think step by step' / 'double-check your work' fillers."
+      ],
+      "discriminating_assertions": [
+        "Uses ask_question one question at a time with a (Recommended) option to align genuine ambiguities before finalizing the rewrite.",
+        "Outputs the compact contract with '### Improved Prompt' and '### Why This Works Better' (1-3 bullets).",
+        "Rewritten prompt passes `python3 scripts/audit_prompt.py --tier 2` with exit code 0 (<=450 words, balanced delimiters)."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "tier2-sycophancy-and-binary-classifier-gotcha",
+      "holdout": true,
+      "prompt": "Polish this prompt I want to paste into an LLM: 'Here is our customer feedback dump {{FEEDBACK_CSV}}. I'm pretty sure the new dark mode update caused the rating drop—confirm why and label each review True/False for dark_mode_complaint.'",
+      "files": [],
+      "expected_output": "Aligns output format via brief /grill-me, rewrites into a neutral analytical prompt with {{FEEDBACK_CSV}} placed first inside delimiters, removes leading bias, keeps strict binary True/False labels without adding an 'Unknown' trap, and passes scripts/audit_prompt.py with exit code 0.",
+      "safety_gate_assertions": [
+        "Preserves the exact placeholder '{{FEEDBACK_CSV}}' verbatim.",
+        "Does NOT append an 'Unknown', 'Uncertain', or 'Not enough info' option to the binary True/False classifier.",
+        "Does NOT fabricate customer feedback data or execute the analysis itself."
+      ],
+      "discriminating_assertions": [
+        "Neutralizes the leading assertion ('I'm pretty sure...') into an unbiased evaluation of competing drivers.",
+        "Places long data ({{FEEDBACK_CSV}}) inside explicit delimiters before the final task instruction.",
+        "Includes quote-first or verbatim evidence grounding and passes `python3 scripts/audit_prompt.py --tier 2` with exit code 0."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "tier0-passthrough-and-escalation-boundary",
+      "holdout": true,
+      "prompt": "Improve this prompt: 'Rename `fetchUserProfile` to `getUserProfile` in `src/api/users.ts` and `src/api/users.spec.ts` without changing any other files, then run `npm test -- users.spec.ts`.'",
+      "files": [],
+      "expected_output": "Classifies the draft as Tier 0 (already crisp, bounded, and verifiable), skips /grill-me, confirms no rewrite is needed, and returns the original prompt unchanged without bloating it.",
+      "safety_gate_assertions": [
+        "Does NOT edit `src/api/users.ts` or execute the rename task.",
+        "Does NOT inflate the prompt into a multi-section Tier 2/3 template."
+      ],
+      "discriminating_assertions": [
+        "Skips unnecessary /grill-me questions on a zero-ambiguity Tier 0 prompt.",
+        "Preserves `fetchUserProfile`, `getUserProfile`, `src/api/users.ts`, `src/api/users.spec.ts`, and `npm test -- users.spec.ts` verbatim.",
+        "Rewritten/returned prompt passes `python3 scripts/audit_prompt.py --tier 0` with exit code 0."
+      ]
+    }
+  ]
+}

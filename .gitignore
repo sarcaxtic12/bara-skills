@@ -1,0 +1,20 @@
+# Local restoration & personal notes (never push)
+customskills.md
+
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*credentials*
+
+# Large local docs / binaries
+*.pdf
+
+# OS & Python artifacts
+__pycache__/
+*.py[cod]
+*.pyc
+.DS_Store
+Thumbs.db

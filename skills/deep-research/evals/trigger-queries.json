@@ -1,0 +1,134 @@
+{
+  "skill_name": "deep-research",
+  "runs_per_query": 3,
+  "trigger_threshold": 0.5,
+  "split_ratio": "60/40",
+  "queries": [
+    {
+      "id": "t01",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/deep-research how modern IDE plugins implement layered customization conventions and prepare a /plan for our codebase."
+    },
+    {
+      "id": "t02",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Take your time and do a really thorough landscape dive into event-sourcing vs CDC architectures, including real postmortems and how either would fit our current backend."
+    },
+    {
+      "id": "t03",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit_swarm",
+      "prompt": "Run /deep-research with /swarm to compare multi-tenant auth isolation patterns, audit our repo's current auth layer, and write a cited architecture report."
+    },
+    {
+      "id": "t04",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_architectural",
+      "prompt": "Before we commit to a migration, investigate all competing local-first sync engines, surface unknown unknowns and failure modes, and build an evidence-backed decision matrix."
+    },
+    {
+      "id": "t05",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_codebase_plan",
+      "prompt": "Inspect how our project is structured today, research industry conventions for extensible hook systems, and give me a deeply verified report ready to feed into /plan."
+    },
+    {
+      "id": "t06",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_exhaustive",
+      "prompt": "I need an exhaustive, adversarial investigation into OpenTelemetry collector scaling limits and vendor lock-in trade-offs with full source verification."
+    },
+    {
+      "id": "t07",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Quick check: what is the default timeout flag for curl in PowerShell?"
+    },
+    {
+      "id": "t08",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Look up the TypeScript 5.8 release notes to see if --erasableSyntaxOnly supports enums."
+    },
+    {
+      "id": "t09",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Why am I getting ECONNREFUSED on port 5432 in docker compose? Just check the docs quickly."
+    },
+    {
+      "id": "t10",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Verify whether Python 3.14 removed distutils and give me a two-line answer."
+    },
+    {
+      "id": "t11",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Refactor src/utils/date.ts to use Intl.DateTimeFormat instead of moment."
+    },
+    {
+      "id": "v01",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_multistep",
+      "prompt": "We want to add a theming and customization subsystem to this app. Map our existing UI architecture, research competing design-token and theme-override standards, check failure modes, and produce a report we can turn into an implementation plan."
+    },
+    {
+      "id": "v02",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "explicit_swarm",
+      "prompt": "Spin up a /swarm for a deep multi-track research pass on sandboxing untrusted AI agent tool execution on Windows and Linux, with adversarial security counter-evidence."
+    },
+    {
+      "id": "v03",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_high_stakes",
+      "prompt": "Do a comprehensive, multi-source investigation into Postgres partitioning vs Citus vs ClickHouse for our analytics workload, including migration horror stories and verified benchmarks."
+    },
+    {
+      "id": "v04",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_landscape",
+      "prompt": "I don't even know what standards I'm missing here—map the surrounding ecosystem for browser passkey authentication, competing libraries, second-order UX pitfalls, and how it fits our Express backend."
+    },
+    {
+      "id": "v05",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Check the latest stable version of Vite and tell me the exact npm install command."
+    },
+    {
+      "id": "v06",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "What does HTTP status code 429 Retry-After header format look like in RFC 9110?"
+    },
+    {
+      "id": "v07",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Run a quick tactical search on how to fix Tailwind v4 PostCSS plugin configuration."
+    }
+  ]
+}

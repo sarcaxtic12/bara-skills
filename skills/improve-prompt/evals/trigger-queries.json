@@ -1,0 +1,134 @@
+{
+  "skill_name": "improve-prompt",
+  "runs_per_query": 3,
+  "trigger_threshold": 0.5,
+  "split_ratio": "60/40",
+  "queries": [
+    {
+      "id": "t01",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/improve-prompt rewrite this messy prompt I want to send to Claude: 'fix my react state bug and make it fast'"
+    },
+    {
+      "id": "t02",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "Use /improve-prompt on this draft prompt so another AI doesn't hallucinate when summarizing my meeting notes."
+    },
+    {
+      "id": "t03",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Can you sharpen this rough prompt for me before I paste it into ChatGPT? Don't actually do the task, just make the prompt tighter."
+    },
+    {
+      "id": "t04",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "My prompt is full of old 'act as a 10x expert' fluff and keeps giving bloated answers. Can you clean it up and grill me on what's ambiguous?"
+    },
+    {
+      "id": "t05",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Turn these two messy sentences into a clear, unambiguous prompt I can copy-paste into Gemini."
+    },
+    {
+      "id": "t06",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_multistep",
+      "prompt": "Help me tighten this SQL generation prompt so it stops inventing columns—ask me whatever's unclear first, then give me the copy-pasteable prompt."
+    },
+    {
+      "id": "t07",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Fix the race condition in src/auth/refresh.ts and run the unit tests."
+    },
+    {
+      "id": "t08",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Am I stupid for thinking we should replace Postgres with SQLite for our multi-tenant SaaS? Research the tradeoffs and give me a plan."
+    },
+    {
+      "id": "t09",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Audit our entire backend architecture, run deep research on event sourcing, and write a comprehensive .md build-spec prompt file for a coding agent."
+    },
+    {
+      "id": "t10",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Write a Slack message to #releases announcing our deploy is delayed until 3pm ET."
+    },
+    {
+      "id": "t11",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Create a new reusable Agent Skill for reviewing Terraform plans."
+    },
+    {
+      "id": "v01",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/improve-prompt make this prompt clearer without adding extra scope: 'analyze {{SALES_CSV}} and prove Q4 promo worked'"
+    },
+    {
+      "id": "v02",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Rewrite my prompt below so another model follows my exact JSON schema instead of rambling."
+    },
+    {
+      "id": "v03",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_multistep",
+      "prompt": "Check if this prompt is already good enough as-is or if it needs tightening before I hand it off to another AI agent."
+    },
+    {
+      "id": "v04",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Polish this draft prompt for a code review bot and ask me a couple quick questions if anything is underspecified."
+    },
+    {
+      "id": "v05",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Sanity-check my idea to build a browser extension that auto-summarizes PRs—tell me if I'm missing obvious flaws and draft a plan."
+    },
+    {
+      "id": "v06",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Do a full codebase audit of services/billing/ and deep-research FastAPI migration patterns to generate a detailed .md implementation prompt."
+    },
+    {
+      "id": "v07",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Summarize this Q3 churn report and classify each ticket as True or False."
+    }
+  ]
+}

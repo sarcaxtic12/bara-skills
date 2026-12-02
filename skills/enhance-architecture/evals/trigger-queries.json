@@ -1,0 +1,148 @@
+{
+  "skill_name": "enhance-architecture",
+  "runs_per_query": 3,
+  "trigger_threshold": 0.5,
+  "split_ratio": "60/40",
+  "queries": [
+    {
+      "id": "t01",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "Run /enhance-architecture on this repository to audit our architecture, draft a refactor plan, align with me on trade-offs, and implement the approved improvements."
+    },
+    {
+      "id": "t02",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "our backend monolith is turning into spaghetti where every feature edit breaks unrelated modules — can we figure out what's wrong, plan a safe cleanup, align on priorities, and fix it step by step?"
+    },
+    {
+      "id": "t03",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_multistep",
+      "prompt": "We want to decouple domain logic from our ORM, add CI boundary checks so agents stop breaking layers, and create a proper ARCHITECTURE.md and AGENTS.md without breaking production."
+    },
+    {
+      "id": "t04",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_technical",
+      "prompt": "Help us modernize our legacy payment service architecture incrementally with characterization tests, Branch by Abstraction, and zero-downtime Postgres migrations after we agree on a plan."
+    },
+    {
+      "id": "t05",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_technical",
+      "prompt": "We've accumulated a lot of AI-generated wrapper sprawl, silent error swallowing, and N+1 waterfalls across this API. Audit the architecture and walk me through an upgrade plan before we refactor."
+    },
+    {
+      "id": "t06",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "Use enhance-architecture to harden our service boundaries, error taxonomy, and resilience guardrails without doing a risky ground-up rewrite."
+    },
+    {
+      "id": "t07",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Do a read-only audit of our project's software architecture and give me a prioritized report of risks, but do not plan or change any code."
+    },
+    {
+      "id": "t08",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Redesign our dashboard UI into a pill-first dark mode design system with W3C DTCG color tokens, spring animations, and WCAG/APCA contrast checks."
+    },
+    {
+      "id": "t09",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Fix the off-by-one bug in src/utils/pagination.ts line 42 and add a unit test."
+    },
+    {
+      "id": "t10",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Update the test command typo on line 14 of AGENTS.md from npm test to pnpm test."
+    },
+    {
+      "id": "t11",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Just classify which complexity tier our repo sits in and list our OWASP A10 error-handling gaps — no roadmap or edits needed."
+    },
+    {
+      "id": "t12",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Write a standalone SQL query to calculate monthly recurring revenue grouped by cohort from the invoices table."
+    },
+    {
+      "id": "v01",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "this codebase has grown from 2 devs to 12 and deploys keep colliding; audit the structure, grill me on the right modular monolith boundaries, and guide us through ratcheting dependency checks safely."
+    },
+    {
+      "id": "v02",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_multistep",
+      "prompt": "Our three microservices are chatty and costing a fortune to run. Assess whether we should consolidate them into a cohesive monolith, propose a Strangler Fig plan, confirm trade-offs with me, and execute."
+    },
+    {
+      "id": "v03",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "Run /enhance-architecture to clean up our data modeling invariants, add a transactional outbox, and tighten our CI fitness functions."
+    },
+    {
+      "id": "v04",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_technical",
+      "prompt": "Before we onboard more coding agents to this repo, inspect its architectural weaknesses, align with me on a phased hardening plan, and ship the approved boundary rules and governance docs."
+    },
+    {
+      "id": "v05",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Run /audit-architecture to check our repo for AI code slop, security flaws, and N+1 bottlenecks and stop after delivering the audit report."
+    },
+    {
+      "id": "v06",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Refactor our Jetpack Compose screens to use Material 3 Expressive springs, tabular numerals, and concentric capsule buttons."
+    },
+    {
+      "id": "v07",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Create a new reusable AI agent skill for our internal deployment CLI."
+    },
+    {
+      "id": "v08",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Explain the difference between Event Notification, ECST, and Event Sourcing in plain English."
+    }
+  ]
+}

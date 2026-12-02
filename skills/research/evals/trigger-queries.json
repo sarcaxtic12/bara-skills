@@ -1,0 +1,148 @@
+{
+  "skill_name": "research",
+  "runs_per_query": 3,
+  "trigger_threshold": 0.5,
+  "split_ratio": "60/40",
+  "queries": [
+    {
+      "id": "t01",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/research and provide a few blue themes for my project"
+    },
+    {
+      "id": "t02",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/research the current recommended Vite 6 config for React + Tailwind v4"
+    },
+    {
+      "id": "t03",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Can you quickly look up the right Content-Security-Policy header for our app before we add it?"
+    },
+    {
+      "id": "t04",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Check if the `--legacy-peer-deps` flag or `overrides` is the current way npm handles peer conflicts in our repo."
+    },
+    {
+      "id": "t05",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_multistep",
+      "prompt": "Look up the latest WCAG AA contrast rules and oklch syntax, then give me a compact brief I can hand to our UI implementer."
+    },
+    {
+      "id": "t06",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Did Pydantic v2 deprecate `class Config`? Verify the exact replacement for our pinned version."
+    },
+    {
+      "id": "t07",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Do a deep architectural comparison of Kafka vs RabbitMQ vs NATS JetStream vs AWS SQS across throughput, ordering, ops cost, and multi-region disaster recovery."
+    },
+    {
+      "id": "t08",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Run an exhaustive literature review and market landscape report on agentic memory architectures from 2023 to 2026 with full citations."
+    },
+    {
+      "id": "t09",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Audit our entire codebase's software architecture for scaling bottlenecks, security boundaries, and technical debt."
+    },
+    {
+      "id": "t10",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Rename the `handleClick` function in `src/App.tsx` to `onSubmit` and fix the TypeScript error on line 42."
+    },
+    {
+      "id": "t11",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Compare five enterprise observability vendors (Datadog, New Relic, Honeycomb, Grafana Cloud, Dynatrace) for a 3-year multi-cloud migration strategy."
+    },
+    {
+      "id": "t12",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Write a comprehensive RFC evaluating whether our organization should move from a monolith to microservices across billing, auth, and analytics."
+    },
+    {
+      "id": "v01",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/research best dark-mode typography scale and font pairing defaults for a developer docs site"
+    },
+    {
+      "id": "v02",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Before we write the GitHub Action, check what the current non-deprecated Node version and `actions/checkout` tag are."
+    },
+    {
+      "id": "v03",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_multistep",
+      "prompt": "Verify the exact Stripe webhook signature header and raw-body requirement for Express so we don't hit a gotcha."
+    },
+    {
+      "id": "v04",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Quickly check whether SQLite WAL mode has any gotchas on Docker bind mounts before we enable it."
+    },
+    {
+      "id": "v05",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Conduct a deep-dive security and compliance strategy comparing SOC 2 Type II, ISO 27001, and FedRAMP readiness across our cloud, CI/CD, and data warehouse layers."
+    },
+    {
+      "id": "v06",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Spend multiple research waves investigating the full competitive landscape of open-source vector databases and produce a 3,000-word executive decision memo."
+    },
+    {
+      "id": "v07",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Just explain what a Python list comprehension is with two quick examples."
+    },
+    {
+      "id": "v08",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Evaluate migrating our database, message queue, search engine, and auth provider simultaneously to Cloudflare Workers + D1 + Queues with a 12-month cost projection."
+    }
+  ]
+}

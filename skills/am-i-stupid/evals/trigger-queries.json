@@ -1,0 +1,134 @@
+{
+  "skill_name": "am-i-stupid",
+  "runs_per_query": 3,
+  "trigger_threshold": 0.5,
+  "split_ratio": "60/40",
+  "queries": [
+    {
+      "id": "t01",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/am-i-stupid I want to replace our Postgres full-text search with a self-hosted vector database for 10,000 product rows."
+    },
+    {
+      "id": "t02",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/am-i-stupid Check if my plan to build a custom OAuth2 provider from scratch for our B2B MVP makes any sense."
+    },
+    {
+      "id": "t03",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Tell me honestly if I'm over-engineering this before we build it: I'm thinking of adding GraphQL federation across two small Express services."
+    },
+    {
+      "id": "t04",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Reality-check my idea and help me plan it out—I want to move all our cron jobs into Temporal for a solo side project."
+    },
+    {
+      "id": "t05",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_multistep",
+      "prompt": "Pressure-test my caching architecture, grill me on the assumptions, research current best practices, and write an implementation plan."
+    },
+    {
+      "id": "t06",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/am-i-stupid I'm planning to use SQLite in WAL mode on a single VPS for a 200-DAU SaaS app instead of managed Postgres."
+    },
+    {
+      "id": "t07",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Rewrite this rough prompt to be clearer and more specific before I paste it into another chat."
+    },
+    {
+      "id": "t08",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "/improve-prompt make my prompt about refactoring the billing module tighter and less ambiguous."
+    },
+    {
+      "id": "t09",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Author an exhaustive codebase-grounded .md prompt spec for another agent to execute our entire auth migration."
+    },
+    {
+      "id": "t10",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "/write-a-prompt inspect the repo deeply and generate a standalone prompt markdown file for migrating from Prisma to Drizzle."
+    },
+    {
+      "id": "t11",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Just fix the null pointer bug in src/auth/session.ts right now."
+    },
+    {
+      "id": "v01",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/am-i-stupid I want to build a custom WebSocket sync engine instead of using Server-Sent Events for one-way live notifications."
+    },
+    {
+      "id": "v02",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "Poke holes in this idea before I waste a weekend on it: I want to train a custom LoRA to classify 8 support ticket categories."
+    },
+    {
+      "id": "v03",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_multistep",
+      "prompt": "Sanity check whether I'm reinventing the wheel with a custom job queue in Postgres, align on the right design, and draft a plan."
+    },
+    {
+      "id": "v04",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "/am-i-stupid Is storing user-uploaded PDFs directly in Postgres bytea columns for a 500-doc internal wiki actually dumb?"
+    },
+    {
+      "id": "v05",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Polish my prompt wording so it asks for JSON output cleanly—no research or planning needed."
+    },
+    {
+      "id": "v06",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Write a comprehensive reusable .md prompt specification grounded in all files under src/payments/."
+    },
+    {
+      "id": "v07",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Conduct an exhaustive multi-wave literature review and architectural comparison of 6 distributed consensus protocols."
+    }
+  ]
+}

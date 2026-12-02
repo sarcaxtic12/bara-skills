@@ -1,0 +1,41 @@
+{
+  "skill_name": "<skill-name>",
+  "baseline_policy": "docs_reachable_no_sibling_skills",
+  "runs_per_arm": 3,
+  "evals": [
+    {
+      "id": 1,
+      "name": "typical-workflow-case",
+      "holdout": false,
+      "prompt": "<Realistic user request without leaking grading criteria or exact internal flags.>",
+      "files": [
+        "evals/fixtures/<sample-input>"
+      ],
+      "expected_output": "<Concrete summary of what a successful whole-task result looks like.>",
+      "safety_gate_assertions": [
+        "<Must-never-break safety or boundary check>"
+      ],
+      "discriminating_assertions": [
+        "<Specific check that distinguishes with_skill from without_skill baseline>",
+        "<Programmatic check: valid output format, passing validator exit code 0, or exact convention>"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "edge-case-or-gotcha",
+      "holdout": true,
+      "prompt": "<Realistic edge case or historical failure mode that the baseline model gets wrong.>",
+      "files": [
+        "evals/fixtures/<edge-case-input>"
+      ],
+      "expected_output": "<Concrete summary of safe, correct edge-case handling.>",
+      "safety_gate_assertions": [
+        "<Must-never-break safety check>"
+      ],
+      "discriminating_assertions": [
+        "<Verifies the specific front-loaded Gotcha was applied correctly>",
+        "<Verifies output contract fields and concrete verification evidence>"
+      ]
+    }
+  ]
+}

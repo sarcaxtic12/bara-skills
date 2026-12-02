@@ -1,0 +1,148 @@
+{
+  "skill_name": "audit-architecture",
+  "runs_per_query": 3,
+  "trigger_threshold": 0.5,
+  "split_ratio": "60/40",
+  "queries": [
+    {
+      "id": "t01",
+      "split": "train",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "Audit the architecture of this repository and give me a prioritized breakdown of structural risks."
+    },
+    {
+      "id": "t02",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "we're a 4-dev team and this repo feels way too complicated with kafka and 12 wrappers—can you diagnose our system design without changing anything?"
+    },
+    {
+      "id": "t03",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_symptom",
+      "prompt": "Check our backend for N+1 queries, fail-open auth edge cases, missing DB timeouts, and silent catch blocks—read-only review only."
+    },
+    {
+      "id": "t04",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_baseline",
+      "prompt": "Before we onboard two new engineers, assess our codebase health, module boundaries, test rigor, and whether our ARCHITECTURE.md matches reality."
+    },
+    {
+      "id": "t05",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_data",
+      "prompt": "Evaluate whether our SQLite setup and transaction handling will hold up under concurrent writes and look for any dual-write bugs."
+    },
+    {
+      "id": "t06",
+      "split": "train",
+      "should_trigger": true,
+      "style": "implicit_slop",
+      "prompt": "We used coding agents heavily last quarter—can you inspect the repo for AI code slop, lint suppression gaming, shallow wrappers, and missing boundary checks?"
+    },
+    {
+      "id": "t07",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Audit our architecture, grill me on the priorities, create an implementation plan, and refactor the data layer."
+    },
+    {
+      "id": "t08",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Review our Compose UI screens for pill button concentricity, OKLCH dark-mode contrast, and spring animations."
+    },
+    {
+      "id": "t09",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Run prettier and eslint --fix across src/ to clean up formatting before I open a PR."
+    },
+    {
+      "id": "t10",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Fix the off-by-one bug in src/billing/proration.ts line 84 and add a unit test."
+    },
+    {
+      "id": "t11",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Write a SQL migration to add an index on orders(org_id, created_at) without locking writes."
+    },
+    {
+      "id": "t12",
+      "split": "train",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Upgrade our project's architecture using Strangler Fig and set up dependency-cruiser in CI."
+    },
+    {
+      "id": "v01",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_multistep",
+      "prompt": "Give me a strict read-only architectural health check of this Go service: tier fit, OWASP 2025 gaps, observability, and git churn hotspots."
+    },
+    {
+      "id": "v02",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_casual",
+      "prompt": "our p99 latency spikes every few minutes and deploys feel risky—can you inspect the architecture and pinpoint the structural causes without editing code?"
+    },
+    {
+      "id": "v03",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "explicit",
+      "prompt": "Run an architecture audit on this monorepo and flag where domain logic is leaking into HTTP controllers or ORM models."
+    },
+    {
+      "id": "v04",
+      "split": "validation",
+      "should_trigger": true,
+      "style": "implicit_security",
+      "prompt": "Assess our API's resilience and failure handling—check timeouts, retry stacking, health checks, and fail-closed security paths."
+    },
+    {
+      "id": "v05",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Walk me through improving this codebase's architecture end-to-end: audit it, make a plan, align with me, and implement the fixes."
+    },
+    {
+      "id": "v06",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Design a dark-mode color palette and W3C DTCG design tokens for our trading dashboard."
+    },
+    {
+      "id": "v07",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Explain what Functional Core, Imperative Shell means in general software engineering theory."
+    },
+    {
+      "id": "v08",
+      "split": "validation",
+      "should_trigger": false,
+      "style": "near_miss_negative",
+      "prompt": "Create a new reusable AI agent skill for running our Postgres backup script."
+    }
+  ]
+}
