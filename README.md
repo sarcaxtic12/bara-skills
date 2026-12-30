@@ -23,7 +23,7 @@ A curated collection of production-ready [Agent Skills](https://agentskills.io) 
 | **audit-architecture** | `/audit-architecture` | Read-only codebase architecture audit (Complexity Tiers 0–4, OWASP 2025/ASVS 5.0, AI-slop detection) with deterministic `scan_repo.mjs`. |
 | **enhance-architecture** | `/enhance-architecture` | Incremental, non-breaking architecture evolution (`disable-model-invocation: true`) gated by `/audit-architecture`, `/plan`, and `/grill-me`. |
 | **create-skill** | `/create-skill` | Research-first skill authoring, anti-slop pruning, and strict open-spec validator (`validate_skill.mjs`). |
-| **efficient** | `/efficient` | Model-tiered subagent orchestration across `Helium Low/Medium` and `Neon Medium/High` to cut quota burn without degrading quality on critical work. |
+| **efficient** | `/efficient` | Model-tiered subagent orchestration across `Helium Medium/High/XHigh` and `Neon High/XHigh` (T1–T6) to cut quota burn without degrading quality on foundational work. |
 | **video-game-builder** | `/video-game-builder` | End-to-end HTML5 Canvas / web game design, tactile game-feel, procedural Web Audio synthesis, and playtest verification. |
 
 ### Companion Subagents (`agents/`)
